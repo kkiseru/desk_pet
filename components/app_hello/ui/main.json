@@ -1,0 +1,70 @@
+{
+  "screen": "cat_pet",
+  "w": 480,
+  "h": 480,
+  "screen_bg": "#FFF8E9",
+  "font": "fonts/DejaVuSans.ttf",
+  "default_font_size": 20,
+  "swipe": false,
+  "objects": [
+    { "type": "label", "parent": -1, "x": 28, "y": 24, "w": 300, "h": 32, "text": "Mochi", "font_size": 30, "fg_color": "#4A4037", "font": "fonts/DejaVuSans-Bold.ttf" },
+    { "type": "label", "parent": -1, "x": 28, "y": 58, "w": 260, "h": 24, "text": "CONTENT", "font_size": 15, "fg_color": "#A07A5A", "name": "cat_mood", "bind": "cat_mood" },
+    { "type": "container", "parent": -1, "x": 356, "y": 24, "w": 96, "h": 58, "bg_color": "#F1DFC7", "radius": 18 },
+    { "type": "label", "parent": -1, "x": 370, "y": 31, "w": 68, "h": 20, "text": "BONUS", "font_size": 12, "fg_color": "#9B7A60", "text_align": "center" },
+    { "type": "label", "parent": -1, "x": 370, "y": 52, "w": 68, "h": 26, "text": "120", "font_size": 23, "fg_color": "#4A4037", "text_align": "center", "font": "fonts/DejaVuSans-Bold.ttf", "name": "pet_score", "bind": "pet_score" },
+    { "type": "container", "parent": -1, "x": 28, "y": 96, "w": 424, "h": 48, "bg_color": "#FFFFFF", "radius": 16, "border_color": "#E6D7C4", "border_width": 1 },
+    { "type": "label", "parent": -1, "x": 46, "y": 108, "w": 170, "h": 22, "text": "Happiness 72%", "font_size": 16, "fg_color": "#7A6A5B", "name": "happiness", "bind": "happiness" },
+    { "type": "label", "parent": -1, "x": 248, "y": 108, "w": 184, "h": 22, "text": "Energy 84%", "font_size": 16, "fg_color": "#7A6A5B", "text_align": "right", "name": "energy", "bind": "energy" },
+
+    { "type": "container", "parent": -1, "x": 118, "y": 176, "w": 244, "h": 164, "bg_color": "#F5E3C4", "radius": 115, "border_color": "#DFC69F", "border_width": 2 },
+    { "type": "container", "parent": -1, "x": 116, "y": 138, "w": 92, "h": 92, "bg_color": "#F4E0BC", "radius": 18 },
+    { "type": "container", "parent": -1, "x": 272, "y": 138, "w": 92, "h": 92, "bg_color": "#F4E0BC", "radius": 18 },
+    { "type": "container", "parent": -1, "x": 168, "y": 226, "w": 34, "h": 42, "bg_color": "#4A4037", "radius": 17 },
+    { "type": "container", "parent": -1, "x": 278, "y": 226, "w": 34, "h": 42, "bg_color": "#4A4037", "radius": 17 },
+    { "type": "container", "parent": -1, "x": 178, "y": 232, "w": 9, "h": 12, "bg_color": "#FFFFFF", "radius": 5 },
+    { "type": "container", "parent": -1, "x": 288, "y": 232, "w": 9, "h": 12, "bg_color": "#FFFFFF", "radius": 5 },
+    { "type": "container", "parent": -1, "x": 224, "y": 276, "w": 32, "h": 22, "bg_color": "#C98E82", "radius": 12 },
+    { "type": "container", "parent": -1, "x": 132, "y": 302, "w": 216, "h": 72, "bg_color": "#FFF9ED", "radius": 36 },
+
+    { "type": "button", "parent": -1, "x": 138, "y": 190, "w": 204, "h": 150, "radius": 75, "bg_color": "#FFFFFF", "name": "cat_pet", "callback": "cat_pet" },
+
+    { "type": "container", "parent": -1, "x": 28, "y": 374, "w": 424, "h": 42, "bg_color": "#EAF1DF", "radius": 21 },
+    { "type": "label", "parent": -1, "x": 46, "y": 382, "w": 388, "h": 24, "text": "Best friend mode!", "font_size": 17, "fg_color": "#657251", "text_align": "center", "name": "alert_text", "bind": "alert_text" },
+
+    { "type": "button", "parent": -1, "x": 28, "y": 424, "w": 128, "h": 42, "radius": 21, "bg_color": "#F1DFC7", "name": "cat_feed", "callback": "cat_feed" },
+    { "type": "label", "parent": -1, "x": 28, "y": 424, "w": 128, "h": 42, "text": "Snack", "font_size": 17, "fg_color": "#4A4037", "text_align": "center", "font": "fonts/DejaVuSans-Bold.ttf" },
+    { "type": "button", "parent": -1, "x": 176, "y": 424, "w": 128, "h": 42, "radius": 21, "bg_color": "#E4EFCF", "name": "cat_play", "callback": "cat_play" },
+    { "type": "label", "parent": -1, "x": 176, "y": 424, "w": 128, "h": 42, "text": "Mini-game", "font_size": 17, "fg_color": "#4A4037", "text_align": "center", "font": "fonts/DejaVuSans-Bold.ttf" },
+    { "type": "button", "parent": -1, "x": 324, "y": 424, "w": 128, "h": 42, "radius": 21, "bg_color": "#F2CFC7", "name": "pet_alert", "callback": "pet_alert" },
+    { "type": "label", "parent": -1, "x": 324, "y": 424, "w": 128, "h": 42, "text": "Alert", "font_size": 17, "fg_color": "#4A4037", "text_align": "center", "font": "fonts/DejaVuSans-Bold.ttf" },
+
+    { "type": "container", "parent": -1, "x": 116, "y": 158, "w": 248, "h": 52, "bg_color": "#FFFFFF", "radius": 12, "border_color": "#D9CBAF", "border_width": 2 },
+    { "type": "container", "parent": -1, "x": 228, "y": 206, "w": 24, "h": 16, "bg_color": "#FFFFFF", "radius": 3 },
+    { "type": "label", "parent": -1, "x": 132, "y": 168, "w": 216, "h": 30, "text": "Purrr... +love!", "font_size": 16, "fg_color": "#657251", "text_align": "center", "name": "alert_text", "bind": "alert_text" },
+
+    { "type": "container", "parent": -1, "x": 142, "y": 224, "w": 196, "h": 112, "bg_color": "#F5E4C5", "radius": 2, "border_color": "#CBB890", "border_width": 3 },
+    { "type": "container", "parent": -1, "x": 122, "y": 206, "w": 40, "h": 52, "bg_color": "#F5E4C5", "radius": 2, "border_color": "#CBB890", "border_width": 3 },
+    { "type": "container", "parent": -1, "x": 318, "y": 206, "w": 40, "h": 52, "bg_color": "#F5E4C5", "radius": 2, "border_color": "#CBB890", "border_width": 3 },
+    { "type": "container", "parent": -1, "x": 132, "y": 196, "w": 24, "h": 24, "bg_color": "#F5E4C5", "radius": 0 },
+    { "type": "container", "parent": -1, "x": 324, "y": 196, "w": 24, "h": 24, "bg_color": "#F5E4C5", "radius": 0 },
+
+    { "type": "container", "parent": -1, "x": 178, "y": 250, "w": 22, "h": 28, "bg_color": "#4A4037", "radius": 2 },
+    { "type": "container", "parent": -1, "x": 280, "y": 250, "w": 22, "h": 28, "bg_color": "#4A4037", "radius": 2 },
+    { "type": "container", "parent": -1, "x": 184, "y": 250, "w": 8, "h": 8, "bg_color": "#FFFFFF", "radius": 0 },
+    { "type": "container", "parent": -1, "x": 286, "y": 250, "w": 8, "h": 8, "bg_color": "#FFFFFF", "radius": 0 },
+
+    { "type": "container", "parent": -1, "x": 229, "y": 286, "w": 22, "h": 16, "bg_color": "#C98E82", "radius": 2 },
+    { "type": "container", "parent": -1, "x": 218, "y": 300, "w": 44, "h": 18, "bg_color": "#4A4037", "radius": 2 },
+    { "type": "container", "parent": -1, "x": 224, "y": 300, "w": 32, "h": 8, "bg_color": "#E9A5A0", "radius": 0 },
+
+    { "type": "container", "parent": -1, "x": 154, "y": 270, "w": 36, "h": 4, "bg_color": "#7A6A5B", "radius": 0 },
+    { "type": "container", "parent": -1, "x": 146, "y": 282, "w": 44, "h": 4, "bg_color": "#7A6A5B", "radius": 0 },
+    { "type": "container", "parent": -1, "x": 290, "y": 270, "w": 36, "h": 4, "bg_color": "#7A6A5B", "radius": 0 },
+    { "type": "container", "parent": -1, "x": 290, "y": 282, "w": 44, "h": 4, "bg_color": "#7A6A5B", "radius": 0 },
+
+    { "type": "container", "parent": -1, "x": 164, "y": 326, "w": 32, "h": 42, "bg_color": "#F5E4C5", "radius": 2, "border_color": "#CBB890", "border_width": 3 },
+    { "type": "container", "parent": -1, "x": 284, "y": 326, "w": 32, "h": 42, "bg_color": "#F5E4C5", "radius": 2, "border_color": "#CBB890", "border_width": 3 },
+
+    { "type": "button", "parent": -1, "x": 118, "y": 196, "w": 244, "h": 172, "radius": 12, "bg_color": "#FFFFFF", "name": "cat_pet", "callback": "cat_pet" }
+  ]
+}
