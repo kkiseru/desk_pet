@@ -1,5 +1,9 @@
 # ESP-Mosaico desk_pet
 
+<img width="986" height="712" alt="image" src="https://github.com/user-attachments/assets/cdb5bac0-49a3-4d1f-83c8-008030247277" />
+Architecture
+
+
 Created with `python mosaico.py project init my_app`.
 The same GSP 1.5.1 scene and portable C UI run on PC and ESP-Mosaico.
 
